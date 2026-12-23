@@ -4,14 +4,18 @@ Táto kapitola pokrýva § 14 až § 22 zákona č. 108/2024 Z. z. o ochrane spo
 
 ### § 14
 
-> Zmluva uzavretá na diaľku a zmluva uzavretá mimo prevádzkových priestorov obchodníka
+> **Zmluva uzavretá na diaľku a zmluva uzavretá mimo prevádzkových priestorov obchodníka**
 >
 > (1) Zmluvou uzavretou na diaľku je zmluva medzi obchodníkom a spotrebiteľom dohodnutá a uzavretá výlučne prostredníctvom jedného alebo viacerých prostriedkov diaľkovej komunikácie bez súčasnej fyzickej prítomnosti obchodníka a spotrebiteľa, najmä využitím online rozhrania, elektronickej pošty, telefónu, faxu, adresného listu alebo ponukového katalógu.
 >
 > (2) Zmluvou uzavretou mimo prevádzkových priestorov obchodníka je zmluva medzi obchodníkom a spotrebiteľom
+>
 > a) uzavretá za súčasnej fyzickej prítomnosti obchodníka a spotrebiteľa na mieste, ktoré nie je prevádzkovým priestorom obchodníka,
+>
 > b) na ktorej uzavretie dal návrh spotrebiteľ obchodníkovi na mieste, ktoré nie je prevádzkovým priestorom obchodníka,
+>
 > c) uzavretá v prevádzkových priestoroch obchodníka alebo prostredníctvom prostriedkov diaľkovej komunikácie bezprostredne po individuálnom a osobnom oslovení spotrebiteľa obchodníkom na mieste, ktoré nie je prevádzkovým priestorom obchodníka, alebo
+>
 > d) uzavretá počas predajnej akcie alebo v súvislosti s ňou.
 >
 > (3) Prevádzkovými priestormi podľa odseku 2 sa rozumie prevádzkareň alebo iný priestor, kde obchodník alebo osoba, ktorá koná v mene alebo na účet obchodníka, zvyčajne vykonáva svoju podnikateľskú činnosť alebo povolanie. Za prevádzkareň sa nepovažujú prevádzkové priestory využívané obchodníkmi a organizátormi predajných akcií na organizovanie a uskutočňovanie jednorazových predajných a prezentačných obchodných aktivít.
@@ -19,63 +23,106 @@ Táto kapitola pokrýva § 14 až § 22 zákona č. 108/2024 Z. z. o ochrane spo
 > (4) Predajnou akciou sa rozumie podujatie, ktoré sa koná mimo prevádzkových priestorov obchodníka a domácnosti spotrebiteľa, je určené pre obmedzený počet spotrebiteľov s prístupom na základe adresovaného oznámenia, z ktorého je zrejmé, že ide o pozvanie (ďalej len „pozvánka“), a ktorého predmetom je najmä prezentácia, ponuka, predaj alebo poskytnutie produktu, ak obchodník počas podujatia alebo do 15 pracovných dní po uskutočnení podujatia uzavrie so spotrebiteľom zmluvu. Za predajnú akciu sa nepovažuje predaj na verejnej dražbe alebo podujatie, ktorého predmetom je výlučne ochutnávka a konzumácia potravín a nápojov spojená s ich predajom alebo predvedenie a predaj kozmetických výrobkov, ak nie sú predvádzané, ponúkané a predávané aj iné produkty.
 >
 > (5) Ustanovenia § 14 až 22 sa vzťahujú na
-> a) spotrebiteľskú kúpnu zmluvu,⁵⁷)
-> b) spotrebiteľskú zmluvu o zhotovení veci na zákazku,⁵⁸)
-> c) zmluvu s digitálnym plnením,⁵⁹)
+>
+> a) spotrebiteľskú kúpnu zmluvu,57)
+>
+> b) spotrebiteľskú zmluvu o zhotovení veci na zákazku,58)
+>
+> c) zmluvu s digitálnym plnením,59)
+>
 > d) zmluvu, na základe ktorej obchodník poskytuje alebo sa zaviaže poskytnúť spotrebiteľovi službu za odplatu,
+>
 > e) zmluvu o dodávaní vody, ktorá nie je na predaj v obmedzenom objeme alebo v určenom množstve, a zmluvu o dodávke a odbere tepla,
-> f) zmluvu o dodávaní elektriny alebo plynu, ktoré nie sú na predaj v obmedzenom objeme alebo v určenom množstve, okrem § 15 ods. 1 písm. c), f) až i), § 19, § 20, § 21 a 22.
+>
+> f) zmluvu o dodávaní elektriny alebo plynu, ktoré nie sú na predaj v obmedzenom objeme alebo v určenom množstve, okrem § 15 ods. 1 písm. c), f) až i), l), § 19, § 20, § 21 a 22.
 >
 > (6) Ustanovenia § 14 až 22 sa nevzťahujú na
-> a) poskytovanie sociálnej služby a vykonávanie opatrení sociálnoprávnej ochrany detí a sociálnej kurately,
-> b) poskytovanie zdravotnej starostlivosti a služby súvisiacej s poskytovaním zdravotnej starostlivosti,
-> c) poskytovanie finančnej služby okrem § 16 a 20a,
-> d) prevod vlastníckeho práva k nehnuteľnosti,
-> e) nájom nehnuteľnosti na účel bývania,
-> f) zhotovenie stavby alebo podstatnú zmenu stavby, na ktorú sa vyžaduje stavebné povolenie,
-> g) časovo obmedzené užívanie ubytovacích zariadení, poskytovanie dlhodobých rekreačných služieb, ich výmenu a sprostredkovanie ich ďalšieho predaja,
-> h) ambulantný predaj potravín a nápojov alebo iného tovaru určeného na bežnú spotrebu v domácnosti, ak ich obchodník dodáva spotrebiteľovi pravidelne domov alebo na pracovisko,
-> i) zmluvu uzavretú prostredníctvom predajných automatov alebo prevádzkových priestorov s automatizovaným systémom predaja,
-> j) zmluvu uzavretú s podnikom podľa osobitného predpisu³⁴) 1. prostredníctvom verejných telefónnych automatov na účely ich použitia, alebo 2. ktorej predmetom je jedno volanie, jednorazové pripojenie na internet alebo odoslanie jednej faxovej správy,
-> k) prevádzkovanie hazardných hier,
-> l) predaj tovaru pri výkone exekúcie alebo na základe núteného výkonu rozhodnutia orgánu verejnej moci,
-> m) zmluvu o preprave osôb okrem § 17 ods. 3 až 6,
-> n) zmluvu o zájazde okrem § 17 ods. 1 druhej vety, ods. 3 až 6,
-> o) zmluvu o pripojení do distribučnej sústavy a zmluvu o prístupe do distribučnej sústavy a distribúcii elektriny,⁶⁰)
-> p) zmluvu o pripojení do distribučnej siete a zmluvu o prístupe do distribučnej siete a distribúcii plynu.⁶¹)
 >
-> (7) Na zmluvu uzavretú mimo prevádzkových priestorov obchodníka sa nevzťahuje § 5 ods. 1 písm. c), f) až k), § 15, § 17, § 19 až 22, ak celková cena vrátane nákladov na dopravu, dodanie, poštovné a iných nákladov a poplatkov, ktoré má spotrebiteľ podľa zmluvy zaplatiť, nepresiahne 25 eur a obchodník o tom pred uzavretím zmluvy informuje spotrebiteľa. Do celkovej ceny sa zarátavajú všetky plnenia spotrebiteľa podľa závislých zmlúv⁶²) a všetkých zmlúv, ktoré spotrebiteľ a obchodník uzavreli súčasne.
+> a) poskytovanie sociálnej služby a vykonávanie opatrení sociálnoprávnej ochrany detí a sociálnej kurately,
+>
+> b) poskytovanie zdravotnej starostlivosti a služby súvisiacej s poskytovaním zdravotnej starostlivosti,
+>
+> c) poskytovanie finančnej služby okrem § 16 a 20a,
+>
+> d) prevod vlastníckeho práva k nehnuteľnosti,
+>
+> e) nájom nehnuteľnosti na účel bývania,
+>
+> f) zhotovenie stavby alebo podstatnú zmenu stavby, na ktorú sa vyžaduje stavebné povolenie,
+>
+> g) časovo obmedzené užívanie ubytovacích zariadení, poskytovanie dlhodobých rekreačných služieb, ich výmenu a sprostredkovanie ich ďalšieho predaja,
+>
+> h) ambulantný predaj potravín a nápojov alebo iného tovaru určeného na bežnú spotrebu v domácnosti, ak ich obchodník dodáva spotrebiteľovi pravidelne domov alebo na pracovisko,
+>
+> i) zmluvu uzavretú prostredníctvom predajných automatov alebo prevádzkových priestorov s automatizovaným systémom predaja,
+>
+> j) zmluvu uzavretú s podnikom podľa osobitného predpisu34)
+>
+> 1. prostredníctvom verejných telefónnych automatov na účely ich použitia, alebo
+>
+> 2. ktorej predmetom je jedno volanie, jednorazové pripojenie na internet alebo odoslanie jednej faxovej správy,
+>
+> k) prevádzkovanie hazardných hier,
+>
+> l) predaj tovaru pri výkone exekúcie alebo na základe núteného výkonu rozhodnutia orgánu verejnej moci,
+>
+> m) zmluvu o preprave osôb okrem § 17 ods. 3 až 6,
+>
+> n) zmluvu o zájazde okrem § 17 ods. 1 druhej vety, ods. 3 až 6,
+>
+> o) zmluvu o pripojení do distribučnej sústavy a zmluvu o prístupe do distribučnej sústavy a distribúcii elektriny,60)
+>
+> p) zmluvu o pripojení do distribučnej siete a zmluvu o prístupe do distribučnej siete a distribúcii plynu.61)
+>
+> (7) Na zmluvu uzavretú mimo prevádzkových priestorov obchodníka sa nevzťahuje § 5 ods. 1 písm. c), f) až p), § 15, § 17, § 19 až 22, ak celková cena vrátane nákladov na dopravu, dodanie, poštovné a iných nákladov a poplatkov, ktoré má spotrebiteľ podľa zmluvy zaplatiť, nepresiahne 25 eur a obchodník o tom pred uzavretím zmluvy informuje spotrebiteľa. Do celkovej ceny sa zarátavajú všetky plnenia spotrebiteľa podľa závislých zmlúv62) a všetkých zmlúv, ktoré spotrebiteľ a obchodník uzavreli súčasne.
 
-Paragraf definuje dve kľúčové kategórie zmlúv, s ktorými pracuje celá kapitola, a súčasne vymedzuje osobný a vecný rozsah pôsobnosti nasledujúcich ustanovení. Zmluva na diaľku (odsek 1) je charakterizovaná výlučným použitím prostriedkov diaľkovej komunikácie a absenciou súčasnej fyzickej prítomnosti strán — typicky ide o e-shop, telefonickú objednávku alebo objednávku poštou. Zmluva mimo prevádzkových priestorov (odsek 2) naopak zahŕňa aj situácie fyzickej prítomnosti, ale mimo štandardného miesta podnikania — podomový predaj, predaj na ulici, ale aj situáciu, keď si spotrebiteľ sám objedná návštevu obchodníka doma a zmluvu napokon podpíše v jeho prevádzke (písmeno c), pretože rozhodujúci je moment „osobného oslovenia“ mimo prevádzky, nie miesto podpisu. Definícia predajnej akcie (odsek 4) je osobitne dôležitá, keďže na ňu nadväzuje samostatný § 18 s prísnym režimom oznamovacej povinnosti voči Slovenskej obchodnej inšpekcii — zákonodarca tak reaguje na notoricky známy problém agresívnych „zájazdov s predajnou akciou“ zameraných najmä na seniorov.
+Paragraf definuje dve kľúčové kategórie zmlúv, s ktorými pracuje celá kapitola, a súčasne vymedzuje vecný rozsah pôsobnosti nasledujúcich ustanovení. Zmluva na diaľku (odsek 1) je charakterizovaná výlučným použitím prostriedkov diaľkovej komunikácie a absenciou súčasnej fyzickej prítomnosti strán — typicky ide o e-shop, telefonickú objednávku alebo objednávku poštou. Zmluva mimo prevádzkových priestorov (odsek 2) naopak zahŕňa aj situácie fyzickej prítomnosti, ale mimo štandardného miesta podnikania — podomový predaj, predaj na ulici, ale aj situáciu, keď obchodník spotrebiteľa individuálne a osobne osloví mimo prevádzky a zmluva sa uzavrie bezprostredne potom v jeho prevádzke alebo na diaľku (písmeno c), pretože rozhodujúci je moment „osobného oslovenia“ mimo prevádzky, nie miesto podpisu. Definícia predajnej akcie (odsek 4) je osobitne dôležitá, keďže na ňu nadväzuje samostatný § 18 s prísnym režimom oznamovacej povinnosti voči Slovenskej obchodnej inšpekcii — zákonodarca tak reaguje na notoricky známy problém agresívnych „zájazdov s predajnou akciou“ zameraných najmä na seniorov.
 
-Odseky 5 a 6 vymedzujú pozitívny a negatívny vecný rozsah kapitoly — vecná pôsobnosť je široká (kúpne zmluvy, zmluvy o dielo, digitálny obsah, služby, energie), no s výnimkami odôvodnenými špecifikou daných vzťahov (zdravotná starostlivosť, nehnuteľnosti, hazardné hry, verejné dražby). Praktický význam má najmä odsek 7, ktorý zavádza tzv. bagateľnú výnimku pre zmluvy uzavreté mimo prevádzkových priestorov s celkovou cenou do 25 eur — pri takýchto drobných obchodoch (napríklad predaj drobného tovaru na ulici) sa neuplatňujú informačné povinnosti podľa § 15, § 17 a právo na odstúpenie podľa § 19 až 22, čo znižuje administratívnu záťaž pri bagateľných transakciách, avšak len za podmienky, že o tejto skutočnosti bol spotrebiteľ vopred informovaný a že do celkovej ceny sa započítavajú aj súvisiace a súčasne uzavreté zmluvy, čím sa zabraňuje obchádzaniu limitu umelým rozdelením ceny na viacero samostatných zmlúv.
+Odseky 5 a 6 vymedzujú pozitívny a negatívny vecný rozsah kapitoly — vecná pôsobnosť je široká (kúpne zmluvy, zmluvy o zhotovení veci na zákazku, digitálne plnenie, služby, voda, teplo a energie), no s výnimkami odôvodnenými špecifikou daných vzťahov (sociálne služby, zdravotná starostlivosť, finančné služby s výnimkou § 16 a 20a, nehnuteľnosti, hazardné hry, predaj pri exekúcii, preprava osôb a zájazdy s čiastočnými výnimkami, pripojenie do distribučnej sústavy a siete). Pri zmluvách o dodávaní elektriny alebo plynu v neobmedzenom množstve sa podľa odseku 5 písm. f) neuplatnia vybrané informačné povinnosti podľa § 15 ods. 1 a ustanovenia o odstúpení od zmluvy; zákonom č. 310/2025 Z. z. bolo s účinnosťou od 27. 9. 2026 do tohto výpočtu doplnené aj nové písm. l) § 15 ods. 1 (informácia o možnostiach dodania tovaru šetrných k životnému prostrediu), ktorá pri dodávkach energií sieťou nemá zmysel.
+
+Praktický význam má najmä odsek 7, ktorý zavádza tzv. bagateľnú výnimku pre zmluvy uzavreté mimo prevádzkových priestorov s celkovou cenou do 25 eur — pri takýchto drobných obchodoch (napríklad predaj drobného tovaru na ulici) sa neuplatňujú vybrané informačné povinnosti podľa § 5 ods. 1, povinnosti podľa § 15 a § 17 a právo na odstúpenie podľa § 19 až 22, čo znižuje administratívnu záťaž pri bagateľných transakciách. Tá istá novela nadväzne na rozšírenie § 5 ods. 1 upravila odkaz tak, že výnimka zahŕňa § 5 ods. 1 písm. c) a f) až p); aj pri bagateľnej zmluve tak odpadajú nové informácie o záruke na životnosť, opraviteľnosti či aktualizáciách, zatiaľ čo hlavné vlastnosti produktu, údaje o obchodníkovi, cena, podmienky plnenia a poučenie o alternatívnom riešení sporov (§ 5 ods. 1 písm. q)) sa poskytujú naďalej. Výnimka platí len za podmienky, že o tejto skutočnosti bol spotrebiteľ vopred informovaný a že do celkovej ceny sa započítavajú aj plnenia podľa závislých a súčasne uzavretých zmlúv, čím sa zabraňuje obchádzaniu limitu umelým rozdelením ceny na viacero samostatných zmlúv.
 
 ### § 15
 
-> Osobitné informačné povinnosti obchodníka pri zmluve uzavretej na diaľku a zmluve uzavretej mimo prevádzkových priestorov obchodníka
+> **Osobitné informačné povinnosti obchodníka pri zmluve uzavretej na diaľku a zmluve uzavretej mimo prevádzkových priestorov obchodníka**
 >
 > (1) Obchodník je povinný pred uzavretím zmluvy uzavretej na diaľku alebo zmluvy uzavretej mimo prevádzkových priestorov obchodníka alebo pred tým, ako spotrebiteľ odošle objednávku, ak sa zmluva uzatvára na základe objednávky spotrebiteľa, okrem informácií podľa § 5 spotrebiteľovi jasne a zrozumiteľne oznámiť
+>
 > a) adresu elektronickej pošty obchodníka,
+>
 > b) iný prostriedok online komunikácie, ktorý umožňuje spotrebiteľovi uchovávať na trvanlivom médiu obsah písomnej komunikácie s obchodníkom vrátane dátumu a času komunikácie, ak ho obchodník využíva na komunikáciu so spotrebiteľom,
+>
 > c) adresu obchodníka alebo osoby, v ktorej mene obchodník koná, na ktorej môže spotrebiteľ uplatniť práva zo zodpovednosti za vady produktu, odstúpenie od zmluvy, žiadosť o nápravu alebo podať iný podnet, ak ide o adresu odlišnú od adresy podľa § 5 ods. 1 písm. b),
-> d) informáciu, že predajná cena je pre konkrétneho spotrebiteľa alebo pre skupinu spotrebiteľov určená na základe automatizovaného rozhodovania vrátane profilovania,⁶³)
+>
+> d) informáciu, že predajná cena je pre konkrétneho spotrebiteľa alebo pre skupinu spotrebiteľov určená na základe automatizovaného rozhodovania vrátane profilovania,63)
+>
 > e) cenu za použitie prostriedkov diaľkovej komunikácie, ktoré je možné použiť pri uzavretí zmluvy, ak sa cena počíta na základe zvýšenej sadzby,
+>
 > f) poučenie o práve spotrebiteľa odstúpiť od zmluvy podľa § 19 ods. 1, podmienkach, lehote a postupe pri uplatňovaní práva na odstúpenie od zmluvy; obchodník zároveň poskytne spotrebiteľovi vzorový formulár na odstúpenie od zmluvy podľa prílohy č. 2 a ak obchodník je povinný zabezpečiť, aby spotrebiteľ mohol odstúpiť od zmluvy uzavretej na diaľku prostredníctvom online rozhrania použitím osobitnej funkcie na odstúpenie od zmluvy (ďalej len „funkcia na odstúpenie od zmluvy“) podľa § 20a, poučenie o práve spotrebiteľa odstúpiť od zmluvy podľa § 19 ods. 1 zahŕňa aj informáciu o existencii a umiestnení funkcie na odstúpenie od zmluvy podľa § 20a,
+>
 > g) poučenie o povinnosti spotrebiteľa znášať náklady na vrátenie tovaru po odstúpení od zmluvy podľa § 19 ods. 1, a ak spotrebiteľ odstúpi od zmluvy uzavretej na diaľku, aj náklady na vrátenie tovaru, ktorý vzhľadom na jeho povahu nie je možné vrátiť prostredníctvom pošty,
+>
 > h) poučenie o povinnosti spotrebiteľa uhradiť obchodníkovi cenu za skutočne poskytnuté plnenie podľa § 21 ods. 5, ak spotrebiteľ odstúpi od zmluvy podľa § 19 ods. 1, ktorej predmetom je poskytnutie služby, po udelení výslovného súhlasu obchodníkovi podľa § 17 ods. 10 písm. c),
+>
 > i) poučenie o tom, že spotrebiteľ nie je oprávnený odstúpiť od zmluvy podľa § 19 ods. 1, alebo poučenie o okolnostiach, za ktorých spotrebiteľ stráca právo na odstúpenie od zmluvy,
+>
 > j) minimálnu dĺžku trvania záväzku spotrebiteľa, ak zo zmluvy vyplýva pre spotrebiteľa taký záväzok,
-> k) poučenie o povinnosti spotrebiteľa zaplatiť preddavok alebo poskytnúť inú finančnú zábezpeku na žiadosť obchodníka a o podmienkach ich poskytnutia, ak zo zmluvy vyplýva pre spotrebiteľa taká povinnosť.
+>
+> k) poučenie o povinnosti spotrebiteľa zaplatiť preddavok alebo poskytnúť inú finančnú zábezpeku na žiadosť obchodníka a o podmienkach ich poskytnutia, ak zo zmluvy vyplýva pre spotrebiteľa taká povinnosť,
+>
+> l) možnosti dodania tovaru šetrné k životnému prostrediu, ak sú dostupné.
 >
 > (2) Pri predaji na verejnej dražbe možno údaje o obchodníkovi podľa odseku 1 písm. a) až c) a podľa § 5 ods. 1 písm. b) a c) nahradiť údajmi o dražobníkovi.
 >
 > (3) Obchodník, ktorý ponúka, predáva alebo poskytuje produkty na diaľku alebo mimo prevádzkových priestorov, je povinný poskytnúť spotrebiteľovi kontaktné údaje podľa odseku 1 písm. a) a b) a podľa § 5 ods. 1 písm. b) a c) na komunikačné prostriedky, ktoré umožňujú spotrebiteľovi rýchlo kontaktovať obchodníka a účinne s ním komunikovať.
 >
 > (4) Obchodník je povinný poskytnúť informácie podľa odseku 1
+>
 > a) spôsobom primeraným prostriedku diaľkovej komunikácie, ak ide o zmluvu uzavretú na diaľku; ak obchodník poskytne informácie na trvanlivom médiu, musia byť pre spotrebiteľa čitateľné,
+>
 > b) čitateľne v listinnej podobe alebo so súhlasom spotrebiteľa na inom trvanlivom médiu, ak ide o zmluvu uzavretú mimo prevádzkových priestorov obchodníka.
 >
-> (5) Obchodník poskytne spotrebiteľovi pred uzavretím zmluvy najmä informácie podľa odseku 1 písm. f) alebo podľa osobitného predpisu,⁶⁴) okrem vzorového formulára na odstúpenie od zmluvy podľa prílohy č. 2 alebo podľa osobitného predpisu,⁶⁵) a informácie podľa § 5 ods. 1 písm. a), b), d) a i), ak obchodník so spotrebiteľom uzatvárajú zmluvu prostredníctvom prostriedku diaľkovej komunikácie s obmedzeným časom alebo priestorom na poskytnutie všetkých informácií podľa odseku 1 a podľa § 5 ods. 1, najmä telefonicky alebo textovou správou. Obchodník poskytne informácie podľa prvej vety prostredníctvom použitého prostriedku diaľkovej komunikácie. Ďalšie informácie podľa odseku 1, podľa § 5 ods. 1 a podľa osobitného predpisu,⁶⁶) vrátane vzorového formulára na odstúpenie od zmluvy podľa prílohy č. 2 alebo podľa osobitného predpisu,⁶⁵) poskytne obchodník podľa odseku 4 písm. a).
+> (5) Obchodník poskytne spotrebiteľovi pred uzavretím zmluvy najmä informácie podľa odseku 1 písm. f) alebo podľa osobitného predpisu,64) okrem vzorového formulára na odstúpenie od zmluvy podľa prílohy č. 2 alebo podľa osobitného predpisu,65) a informácie podľa § 5 ods. 1 písm. a), b), d) a m), ak obchodník so spotrebiteľom uzatvárajú zmluvu prostredníctvom prostriedku diaľkovej komunikácie s obmedzeným časom alebo priestorom na poskytnutie všetkých informácií podľa odseku 1 a podľa § 5 ods. 1, najmä telefonicky alebo textovou správou. Obchodník poskytne informácie podľa prvej vety prostredníctvom použitého prostriedku diaľkovej komunikácie. Ďalšie informácie podľa odseku 1, podľa § 5 ods. 1 a podľa osobitného predpisu,66) vrátane vzorového formulára na odstúpenie od zmluvy podľa prílohy č. 2 alebo podľa osobitného predpisu,65) poskytne obchodník podľa odseku 4 písm. a).
 >
 > (6) Informačná povinnosť podľa odseku 1 písm. f) až h) sa považuje za splnenú, ak obchodník poskytne spotrebiteľovi riadne vyplnené poučenie o uplatnení práva na odstúpenie od zmluvy podľa prílohy č. 3. Požiadavka na jasnosť a zrozumiteľnosť informácií podľa odseku 1 tým nie je dotknutá.
 >
@@ -85,9 +132,11 @@ Odseky 5 a 6 vymedzujú pozitívny a negatívny vecný rozsah kapitoly — vecn�
 >
 > (9) Dôkazné bremeno preukázania splnenia informačných povinností podľa odsekov 1 a 5 znáša obchodník.
 
-Paragraf rozširuje všeobecné informačné povinnosti podľa § 5 o povinnosti špecifické pre zmluvy na diaľku a mimo prevádzkových priestorov, kde spotrebiteľ nemá možnosť si obchodníka a produkt vopred fyzicky overiť. Kľúčové sú najmä písmená f) až i) odseku 1, ktoré upravujú poučovaciu povinnosť o práve na odstúpenie od zmluvy — obchodník musí spotrebiteľa informovať nielen o samotnej existencii tohto práva, ale aj o jeho podmienkach, lehote, postupe, o tom, kto znáša náklady na vrátenie tovaru, prípadne o okolnostiach, za ktorých sa právo stráca (napríklad pri digitálnom obsahu po udelení súhlasu podľa § 17 ods. 10). Odsek 6 pritom uľahčuje obchodníkovi plnenie tejto komplexnej povinnosti tým, že jej riadne splnenie viaže na použitie vzorového poučenia podľa prílohy č. 3 zákona — ide o štandardizovaný nástroj, ktorý znižuje riziko sporu o obsahu poskytnutého poučenia, hoci naďalej platí všeobecná požiadavka jasnosti a zrozumiteľnosti.
+Paragraf rozširuje všeobecné informačné povinnosti podľa § 5 o povinnosti špecifické pre zmluvy na diaľku a mimo prevádzkových priestorov, kde spotrebiteľ nemá možnosť si obchodníka a produkt vopred fyzicky overiť. Kľúčové sú najmä písmená f) až i) odseku 1, ktoré upravujú poučovaciu povinnosť o práve na odstúpenie od zmluvy — obchodník musí spotrebiteľa informovať nielen o samotnej existencii tohto práva, ale aj o jeho podmienkach, lehote, postupe, o tom, kto znáša náklady na vrátenie tovaru, prípadne o okolnostiach, za ktorých sa právo stráca (napríklad pri digitálnom obsahu po udelení súhlasu podľa § 17 ods. 10). Ak je obchodník povinný sprístupniť funkciu na odstúpenie od zmluvy podľa § 20a, poučenie podľa písm. f) zahŕňa aj informáciu o jej existencii a umiestnení. Odsek 6 pritom uľahčuje obchodníkovi plnenie tejto komplexnej povinnosti tým, že jej riadne splnenie viaže na použitie vzorového poučenia podľa prílohy č. 3 zákona — ide o štandardizovaný nástroj, ktorý znižuje riziko sporu o obsahu poskytnutého poučenia, hoci naďalej platí všeobecná požiadavka jasnosti a zrozumiteľnosti.
 
-Odsek 5 rieši praktický problém komunikačných prostriedkov s obmedzeným priestorom alebo časom (typicky telefonický hovor alebo SMS) — v takom prípade postačuje poskytnúť len najdôležitejšie informácie (najmä o práve na odstúpenie a základnú identifikáciu obchodníka), pričom zvyšok informačnej povinnosti musí obchodník splniť dodatočne spôsobom primeraným prostriedku diaľkovej komunikácie. Sankčný mechanizmus v odseku 7 má citeľný ekonomický dopad — ak obchodník nesplní informačnú povinnosť o nákladoch na dopravu alebo o nákladoch na vrátenie tovaru, tieto náklady znáša v plnom rozsahu sám a nemôže ich vymáhať od spotrebiteľa, čo v praxi funguje ako účinný motivačný nástroj popri sankciách zo strany dozorných orgánov. Odsek 9 napokon zavádza obrátené dôkazné bremeno v prospech spotrebiteľa — v prípadnom spore nie je spotrebiteľ ten, kto musí preukazovať, že informácie nedostal, ale naopak obchodník musí preukázať, že si svoju informačnú povinnosť riadne splnil, čo výrazne posilňuje procesné postavenie spotrebiteľa najmä v konaniach pred Slovenskou obchodnou inšpekciou aj v civilnom spore.
+Zákonom č. 310/2025 Z. z. bolo s účinnosťou od 27. 9. 2026 do odseku 1 doplnené písmeno l), podľa ktorého obchodník informuje o možnostiach dodania tovaru šetrných k životnému prostrediu, ak sú dostupné. Povinnosť nevyžaduje, aby obchodník ekologické dodanie zaviedol; ak ho však ponúka (napr. doručenie bicyklovým kuriérom, výdajné miesto namiesto doručenia domov alebo dodanie bez nadbytočného obalu), musí o tom spotrebiteľa pred odoslaním objednávky informovať. Tvrdenia o šetrnosti spôsobu dodania sú zároveň environmentálnymi tvrdeniami (§ 2 písm. n)) a podliehajú zákazu klamlivosti podľa § 10. Podľa § 14 ods. 5 písm. f) sa písm. l) nevzťahuje na zmluvy o dodávaní elektriny alebo plynu v neobmedzenom množstve.
+
+Odsek 5 rieši praktický problém komunikačných prostriedkov s obmedzeným priestorom alebo časom (typicky telefonický hovor alebo SMS) — v takom prípade postačuje poskytnúť prostredníctvom použitého prostriedku len najdôležitejšie informácie, a to poučenie o práve na odstúpenie podľa odseku 1 písm. f) a informácie podľa § 5 ods. 1 písm. a), b), d) a m) (hlavné vlastnosti produktu, identifikácia obchodníka, cena a dĺžka trvania zmluvy, resp. podmienky jej vypovedania; odkaz bol novelou prečíslovaný z doterajšieho písm. i)), pričom zvyšok informačnej povinnosti musí obchodník splniť dodatočne spôsobom primeraným prostriedku diaľkovej komunikácie. Sankčný mechanizmus v odseku 7 má citeľný ekonomický dopad — ak obchodník nesplní informačnú povinnosť o nákladoch na dopravu alebo o nákladoch na vrátenie tovaru, tieto náklady znáša v plnom rozsahu sám a nemôže ich vymáhať od spotrebiteľa, čo v praxi funguje ako účinný motivačný nástroj popri sankciách zo strany orgánov dohľadu. Odsek 9 napokon zavádza obrátené dôkazné bremeno v prospech spotrebiteľa — v prípadnom spore nie je spotrebiteľ ten, kto musí preukazovať, že informácie nedostal, ale naopak obchodník musí preukázať, že si svoju informačnú povinnosť riadne splnil, čo výrazne posilňuje procesné postavenie spotrebiteľa najmä v konaniach pred Slovenskou obchodnou inšpekciou aj v civilnom spore.
 
 ### § 16
 
@@ -109,13 +158,13 @@ Povinnosť podľa písmena a) — transparentnosť radenia ponúk vo výsledkoch
 
 ### § 17
 
-> Ďalšie povinnosti obchodníka a prevádzkovateľa online trhu pri zmluve uzavretej na diaľku a zmluve uzavretej mimo prevádzkových priestorov obchodníka
+> **Ďalšie povinnosti obchodníka a prevádzkovateľa online trhu pri zmluve uzavretej na diaľku a zmluve uzavretej mimo prevádzkových priestorov obchodníka**
 >
 > (1) Obchodník alebo osoba, ktorá koná v mene alebo na účet obchodníka, sú povinní na začiatku telefonického hovoru so zámerom predložiť ponuku na uzavretie alebo zmenu zmluvy oznámiť spotrebiteľovi identifikačné údaje obchodníka podľa § 5 ods. 1 písm. b), obchodný zámer telefonického hovoru a povinnosť spotrebiteľa uhradiť cenu a iné náklady a poplatky za dodanie alebo poskytnutie produktu. Zmluva uzavretá na diaľku podľa prvej vety vznikne doručením súhlasu spotrebiteľa s obsahom ponuky obchodníkovi na trvanlivom médiu.
 >
 > (2) Obchodník je povinný zabezpečiť najneskôr na začiatku postupu vytvárania objednávky spotrebiteľom označenie online rozhrania jasnými a čitateľnými informáciami o prípadných obmedzeniach dodávky alebo poskytnutia produktu a informáciami o spôsoboch platby, ktoré spotrebiteľ môže použiť na úhradu ceny.
 >
-> (3) Obchodník je povinný pri zmluve uzavretej na diaľku prostredníctvom elektronických prostriedkov bezprostredne pred odoslaním objednávky spotrebiteľom výslovne, jednoznačne a zrozumiteľne uviesť informácie podľa § 5 ods. 1 písm. a), d) a i) a § 15 ods. 1 písm. j), ak sa spotrebiteľ podľa zmluvy zaväzuje zaplatiť cenu. Tým nie sú dotknuté informačné povinnosti obchodníka podľa § 5 ods. 1 a § 15 ods. 1.
+> (3) Obchodník je povinný pri zmluve uzavretej na diaľku prostredníctvom elektronických prostriedkov bezprostredne pred odoslaním objednávky spotrebiteľom výslovne, jednoznačne a zrozumiteľne uviesť informácie podľa § 5 ods. 1 písm. a), d), g) a i) a § 15 ods. 1 písm. j), ak sa spotrebiteľ podľa zmluvy zaväzuje zaplatiť cenu. Tým nie sú dotknuté informačné povinnosti obchodníka podľa § 5 ods. 1 a § 15 ods. 1.
 >
 > (4) Obchodník je povinný zabezpečiť, aby spotrebiteľ pri odoslaní objednávky výslovne potvrdil, že bol oboznámený s povinnosťou zaplatiť cenu. Ak je pre odoslanie objednávky potrebné stlačenie tlačidla alebo aktivovanie podobnej funkcie v online rozhraní, tlačidlo alebo funkcia musia byť označené ľahko čitateľným spôsobom slovným spojením „objednávka s povinnosťou platby“ alebo obdobnou formuláciou, ktorá jednoznačne vyjadruje, že odoslanie objednávky zahŕňa povinnosť spotrebiteľa zaplatiť cenu.
 >
@@ -123,32 +172,45 @@ Povinnosť podľa písmena a) — transparentnosť radenia ponúk vo výsledkoch
 >
 > (6) Spotrebiteľovi nevzniknú zo zmluvy alebo v súvislosti s odoslaním objednávky žiadne záväzky, ak obchodník alebo prevádzkovateľ online trhu porušili povinnosť podľa odseku 4.
 >
-> (7) Obchodník alebo osoba, ktorá koná v mene alebo na účet obchodníka, sú povinní na začiatku návštevy u spotrebiteľa oznámiť spotrebiteľovi identifikačné údaje obchodníka podľa § 5 ods. 1 písm. b), obchodný zámer návštevy, povinnosť spotrebiteľa uhradiť cenu a iné náklady a poplatky za dodanie alebo poskytnutie produktu a podľa povahy návštevy aj lehotu na odstúpenie od zmluvy podľa § 20 ods. 1 alebo podľa osobitného predpisu,⁶⁴) ak predmetom návštevy je uzavretie zmluvy alebo návrh na uzavretie alebo zmenu zmluvy.
+> (7) Obchodník alebo osoba, ktorá koná v mene alebo na účet obchodníka, sú povinní na začiatku návštevy u spotrebiteľa oznámiť spotrebiteľovi identifikačné údaje obchodníka podľa § 5 ods. 1 písm. b), obchodný zámer návštevy, povinnosť spotrebiteľa uhradiť cenu a iné náklady a poplatky za dodanie alebo poskytnutie produktu a podľa povahy návštevy aj lehotu na odstúpenie od zmluvy podľa § 20 ods. 1 alebo podľa osobitného predpisu,64) ak predmetom návštevy je uzavretie zmluvy alebo návrh na uzavretie alebo zmenu zmluvy.
 >
-> (8) Obchodník alebo osoba, ktorá koná v mene alebo na účet obchodníka, nemôžu pri návšteve obchodníka u spotrebiteľa, o ktorú spotrebiteľ vopred obchodníka nepožiadal alebo s ňou vopred výslovne nesúhlasil (ďalej len „nevyžiadaná návšteva“), a pred uplynutím lehoty na odstúpenie od zmluvy podľa § 20 ods. 1 písm. b) alebo podľa osobitného predpisu⁶⁴) požadovať alebo prijať od spotrebiteľa akékoľvek peňažné plnenie súvisiace so zmluvou.
+> (8) Obchodník alebo osoba, ktorá koná v mene alebo na účet obchodníka, nemôžu pri návšteve obchodníka u spotrebiteľa, o ktorú spotrebiteľ vopred obchodníka nepožiadal alebo s ňou vopred výslovne nesúhlasil (ďalej len „nevyžiadaná návšteva“), a pred uplynutím lehoty na odstúpenie od zmluvy podľa § 20 ods. 1 písm. b) alebo podľa osobitného predpisu64) požadovať alebo prijať od spotrebiteľa akékoľvek peňažné plnenie súvisiace so zmluvou.
 >
 > (9) Dôkazné bremeno o preukázaní predchádzajúcej žiadosti spotrebiteľa alebo o udelení predchádzajúceho výslovného súhlasu spotrebiteľa s návštevou obchodníka znáša obchodník.
 >
 > (10) Pred začatím poskytovania služby, dodávania vody, ktorá nie je na predaj v obmedzenom objeme alebo v určenom množstve, dodávania tepla alebo pred začatím dodávania digitálneho obsahu, ktorý obchodník dodáva inak ako na hmotnom nosiči, na základe zmluvy uzavretej na diaľku alebo zmluvy uzavretej mimo prevádzkových priestorov obchodníka, ktorou sa spotrebiteľ zaväzuje zaplatiť cenu, pred uplynutím lehoty na odstúpenie od zmluvy podľa § 20 ods. 1 je obchodník povinný
-> a) osobitne poučiť spotrebiteľa o tom, že udelením súhlasu so začatím 1. poskytovania služby pred uplynutím lehoty na odstúpenie od zmluvy stráca po úplnom poskytnutí služby právo na odstúpenie od zmluvy, alebo 2. dodávania digitálneho obsahu, ktorý obchodník dodáva inak ako na hmotnom nosiči, pred uplynutím lehoty na odstúpenie od zmluvy stráca právo na odstúpenie od zmluvy,
+>
+> a) osobitne poučiť spotrebiteľa o tom, že udelením súhlasu so začatím
+>
+> 1. poskytovania služby pred uplynutím lehoty na odstúpenie od zmluvy stráca po úplnom poskytnutí služby právo na odstúpenie od zmluvy, alebo
+>
+> 2. dodávania digitálneho obsahu, ktorý obchodník dodáva inak ako na hmotnom nosiči, pred uplynutím lehoty na odstúpenie od zmluvy stráca právo na odstúpenie od zmluvy,
+>
 > b) vyžiadať vyhlásenie spotrebiteľa, že bol poučený podľa písmena a), a
+>
 > c) vyžiadať od spotrebiteľa výslovný súhlas so začatím poskytovania služby alebo so začatím dodávania vody, tepla alebo digitálneho obsahu pred uplynutím lehoty na odstúpenie od zmluvy.
 >
 > (11) Pri zmluve uzavretej mimo prevádzkových priestorov obchodníka musia byť vyhlásenie spotrebiteľa podľa odseku 10 písm. b) a výslovný súhlas spotrebiteľa podľa odseku 10 písm. c) zaznamenané na trvanlivom médiu.
 >
 > (12) Obchodník je povinný najneskôr pri dodaní produktu alebo pri začatí poskytovania služby doručiť spotrebiteľovi potvrdenie o uzavretí zmluvy na diaľku na trvanlivom médiu. Potvrdenie musí obsahovať
+>
 > a) informácie podľa § 5 ods. 1 a § 15 ods. 1, ak ich obchodník neposkytol spotrebiteľovi pred uzavretím zmluvy,
-> b) potvrdenie o vyhlásení spotrebiteľa podľa odseku 10 písm. b) a potvrdenie o výslovnom súhlase spotrebiteľa podľa odseku 10 písm. c) alebo podľa osobitného predpisu,⁶⁷) ak ich spotrebiteľ poskytol.
+>
+> b) potvrdenie o vyhlásení spotrebiteľa podľa odseku 10 písm. b) a potvrdenie o výslovnom súhlase spotrebiteľa podľa odseku 10 písm. c) alebo podľa osobitného predpisu,67) ak ich spotrebiteľ poskytol.
 >
 > (13) Obchodník bezodkladne po uzavretí zmluvy mimo prevádzkových priestorov obchodníka doručí spotrebiteľovi v listinnej podobe alebo so súhlasom spotrebiteľa na inom trvanlivom médiu
+>
 > a) vyhotovenie zmluvy alebo potvrdenie o uzavretí zmluvy a
-> b) potvrdenie o vyhlásení spotrebiteľa podľa odseku 10 písm. b) a potvrdenie o výslovnom súhlase spotrebiteľa podľa odseku 10 písm. c) alebo podľa osobitného predpisu,⁶⁷) ak ich spotrebiteľ poskytol.
+>
+> b) potvrdenie o vyhlásení spotrebiteľa podľa odseku 10 písm. b) a potvrdenie o výslovnom súhlase spotrebiteľa podľa odseku 10 písm. c) alebo podľa osobitného predpisu,67) ak ich spotrebiteľ poskytol.
 
-Paragraf zoskupuje viacero samostatných, ale tematicky príbuzných povinností, ktoré presahujú rámec čisto informačnej povinnosti a zasahujú do samotného mechanizmu vzniku zmluvy. Odsek 1 upravuje osobitný, prísnejší režim telefonického predaja (tzv. cold calling) — obchodník musí hneď na začiatku hovoru transparentne uviesť svoju identitu a obchodný účel hovoru, čo má zabrániť manipulatívnym technikám skrývania komerčného zámeru; zásadný je aj mechanizmus vzniku zmluvy druhou vetou — samotný telefonický súhlas spotrebiteľa zmluvu nezaväzuje, tá vznikne až následným doručením písomného (na trvanlivom médiu zaznamenaného) súhlasu spotrebiteľa obchodníkovi, čím zákon vytvára efektívnu poistku proti agresívnemu telemarketingu bez potreby dokazovania obsahu samotného telefonátu.
+Paragraf zoskupuje viacero samostatných, ale tematicky príbuzných povinností, ktoré presahujú rámec čisto informačnej povinnosti a zasahujú do samotného mechanizmu vzniku zmluvy. Odsek 1 upravuje osobitný, prísnejší režim telefonického predaja (tzv. cold calling) — obchodník musí hneď na začiatku hovoru transparentne uviesť svoju identitu a obchodný účel hovoru, čo má zabrániť manipulatívnym technikám skrývania komerčného zámeru; zásadný je aj mechanizmus vzniku zmluvy druhou vetou — samotný telefonický súhlas spotrebiteľa zmluvu nezakladá, tá vznikne až doručením súhlasu spotrebiteľa s obsahom ponuky obchodníkovi na trvanlivom médiu, čím zákon vytvára efektívnu poistku proti agresívnemu telemarketingu bez potreby dokazovania obsahu samotného telefonátu.
 
-Odseky 3 a 4 upravujú tzv. „button solution“ — požiadavku, aby tlačidlo na dokončenie objednávky v e-shope bolo jasne označené formuláciou vyjadrujúcou platobnú povinnosť (typicky „objednávka s povinnosťou platby“), pričom nedodržanie tejto povinnosti má drastický civilný následok podľa odseku 6 — spotrebiteľovi vôbec nevzniknú zo zmluvy žiadne záväzky. Ide o jeden z najprísnejších sankčných mechanizmov v celej kapitole, ktorý priamo motivuje prevádzkovateľov e-shopov k technickému súladu objednávkového procesu s dizajnovými požiadavkami zákona, keďže dôsledkom nie je len správny delikt, ale absencia záväzku spotrebiteľa platiť.
+Odsek 3 ukladá obchodníkovi pri zmluve uzavretej elektronicky povinnosť bezprostredne pred odoslaním objednávky výslovne, jednoznačne a zrozumiteľne zopakovať kľúčové informácie. Zákonom č. 310/2025 Z. z. bol s účinnosťou od 27. 9. 2026 tento výpočet zmenený: odkazuje sa na § 5 ods. 1 písm. a), d), g) a i) a § 15 ods. 1 písm. j). Novo tak pred odoslaním objednávky musí byť zobrazená aj informácia o spotrebiteľskej záruke na životnosť tovaru a o existencii zákonnej zodpovednosti za vady v harmonizovanom označení (§ 5 ods. 1 písm. g)). Výkladovú otázku vyvoláva ponechaný odkaz na písm. i): pred novelou ním bola dĺžka trvania zmluvy a podmienky jej vypovedania, ktoré sú po prečíslovaní v § 5 ods. 1 písm. m), zatiaľ čo písm. i) teraz upravuje zodpovednosť za vady služby. Na rozdiel od § 15 ods. 5, kde novela odkaz výslovne zmenila na písm. m), tu k prečíslovaniu nedošlo. Doslovný text teda vyžaduje zopakovať informáciu o zodpovednosti za vady služby; vzhľadom na účel ustanovenia a na smernicu 2011/83/EÚ, ktorú zákon preberá, je však obchodníkom odporúčateľné uviesť pred odoslaním objednávky aj dĺžku trvania zmluvy, resp. podmienky jej vypovedania, spolu s minimálnou dĺžkou záväzku podľa § 15 ods. 1 písm. j).
 
-Odseky 7 až 9 prenášajú obdobnú transparentnú identifikačnú povinnosť aj do fyzickej návštevy u spotrebiteľa a zavádzajú kľúčový pojem „nevyžiadaná návšteva“ — pri nej platí prísny zákaz prijímať akékoľvek peňažné plnenie pred uplynutím lehoty na odstúpenie, pričom dôkazné bremeno o predchádzajúcej žiadosti alebo súhlase spotrebiteľa s návštevou nesie obchodník, čo výrazne komplikuje legitimizáciu podomového predaja bez predchádzajúcej dohody. Odseky 10 a 11 riešia osobitnú situáciu, keď obchodník chce začať s plnením (napríklad s poskytovaním služby alebo dodávaním digitálneho obsahu) ešte pred uplynutím lehoty na odstúpenie — v takom prípade musí získať kvalifikovaný, samostatne zaznamenaný súhlas spotrebiteľa, ktorý je vedomý dôsledku straty práva na odstúpenie, čo priamo nadväzuje na výnimky z práva na odstúpenie podľa § 19 ods. 1 písm. a) a m). Odseky 12 a 13 napokon ukladajú obchodníkovi povinnosť doručiť spotrebiteľovi trvanlivé potvrdenie o uzavretí zmluvy vrátane všetkých informácií, ktoré prípadne neposkytol vopred — ide o poistný mechanizmus zaisťujúci, že spotrebiteľ má vždy k dispozícii kompletnú dokumentáciu zmluvy nezávisle od toho, akým spôsobom a v akom rozsahu prebehla predzmluvná fáza.
+Odsek 4 upravuje tzv. „button solution“ — požiadavku, aby tlačidlo na dokončenie objednávky v e-shope bolo jasne označené formuláciou vyjadrujúcou platobnú povinnosť (typicky „objednávka s povinnosťou platby“), pričom nedodržanie tejto povinnosti má drastický civilný následok podľa odseku 6 — spotrebiteľovi vôbec nevzniknú zo zmluvy žiadne záväzky. Ide o jeden z najprísnejších sankčných mechanizmov v celej kapitole, ktorý priamo motivuje prevádzkovateľov e-shopov k technickému súladu objednávkového procesu s požiadavkami zákona, keďže dôsledkom nie je len správny delikt, ale absencia záväzku spotrebiteľa platiť. Podľa odseku 5 sa povinnosti podľa odsekov 2 až 4 vzťahujú aj na prevádzkovateľa online trhu, ak spotrebiteľ objednáva priamo na online trhu.
+
+Odseky 7 až 9 prenášajú obdobnú transparentnú identifikačnú povinnosť aj do fyzickej návštevy u spotrebiteľa a zavádzajú kľúčový pojem „nevyžiadaná návšteva“ — pri nej platí prísny zákaz požadovať alebo prijať akékoľvek peňažné plnenie pred uplynutím lehoty na odstúpenie, pričom dôkazné bremeno o predchádzajúcej žiadosti alebo súhlase spotrebiteľa s návštevou nesie obchodník, čo výrazne komplikuje podomový predaj bez predchádzajúcej dohody. Odseky 10 a 11 riešia osobitnú situáciu, keď obchodník chce začať s plnením (napríklad s poskytovaním služby alebo dodávaním digitálneho obsahu) ešte pred uplynutím lehoty na odstúpenie — v takom prípade musí spotrebiteľa osobitne poučiť a získať jeho vyhlásenie a výslovný súhlas, pri zmluve mimo prevádzkových priestorov zaznamenané na trvanlivom médiu, čo priamo nadväzuje na výnimky z práva na odstúpenie podľa § 19 ods. 1 písm. a) a m). Odseky 12 a 13 napokon ukladajú obchodníkovi povinnosť doručiť spotrebiteľovi trvanlivé potvrdenie o uzavretí zmluvy vrátane všetkých informácií, ktoré prípadne neposkytol vopred — ide o poistný mechanizmus zaisťujúci, že spotrebiteľ má vždy k dispozícii kompletnú dokumentáciu zmluvy nezávisle od toho, akým spôsobom a v akom rozsahu prebehla predzmluvná fáza.
 
 ### § 18
 
