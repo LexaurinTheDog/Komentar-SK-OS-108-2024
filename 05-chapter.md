@@ -84,6 +84,12 @@ Odseky 2 a 3 uplatňujú obdobnú logiku na prebiehajúce administratívne konan
 
 Odseky 4 a 5 zabezpečujú kontinuitu inštitucionálnej a vykonávacej infraštruktúry naviazanej na predchádzajúcu úpravu. Komisia na posudzovanie podmienok v spotrebiteľských zmluvách a nekalých obchodných praktík predávajúcich, ktorá bola zriadená podľa starého zákona, sa bez potreby jej novozriaďovania automaticky považuje za komisiu podľa § 25 ods. 3 nového zákona (kontinuita orgánu, nie jeho zánik a opätovné zriadenie). Obdobne dovtedajšia vykonávacia vyhláška č. 406/2008 Z. z. o zložení, rozhodovaní, organizácii práce a postupe tejto komisie zostáva dočasne v platnosti a účinnosti až do vydania novej vykonávacej vyhlášky podľa § 25 ods. 5 nového zákona — ide o štandardnú techniku predchádzajúcu právnemu vákuu v období medzi nadobudnutím účinnosti nového zákona a vydaním na neho nadväzujúceho vykonávacieho predpisu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Stk/9/2025](https://obcan.justice.sk/content/public/item/3504d04d-2c4a-4934-b937-748226e3a5e6) — 23. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-9-2025.md)
+  > „Kasačný súd si je vedomý prechodného ustanovenia § 53 ods. 2 a 3 zákona č.108/2024 Z. z., avšak k obdobnému ustanoveniu už vo svojej rozhodovacej činnosti uviedol, že v prípade ak by prechodné ustanovenie „malo viesť k následkom rozporným s čl. 50 ods. 6 Ústavy a so zásadami správneho trestania (teda k uplatneniu pre páchateľa nevýhodnejšej právnej úpravy), sa táto právna úprava neuplatní. Práve naopak, uplatní sa priamo ústavný princíp obsiahnutý v čl. 50 ods. 6 Ústavy (rozhodnutie Najvyššieho súdu Slovenskej republiky sp. zn. 10Asan 6/2019 zo dňa 30. júna 2020 ako aj rozhodnutia Najvyššieho správneho súdu Slovenskej republiky sp. zn. 10Asan 25/2020 zo dňa 26. apríla 2022 či sp. zn. 2Asan 11/2020 zo dňa 26. mája 2022 a iné)“ (rozhodnutie Najvyššieho správneho súdu Slovenskej republiky sp. zn. 2Asan/9/2020 zo dňa 25. augusta 2022).“
+  *Poznámka:* Súd sa vyjadril k § 53 ods. 2 a 3 vo vzťahu k sankčným konaniam (zásada uplatnenia priaznivejšej právnej úpravy).
+
 ### § 53a
 
 > Prechodné ustanovenia k úpravám účinným od 1. januára 2026

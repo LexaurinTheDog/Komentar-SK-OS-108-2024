@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **27. 9. 2026**). Komentár bol aktualizovaný na znenie účinné od 27. 9. 2026 (zmeny vykonané zákonom č. 310/2025 Z. z.); prepracované boli ustanovenia § 2, § 5, § 10, § 11, § 14, § 15, § 17, § 26 a § 43 a novo boli doplnené výklady k Čl. XIII a k prílohám č. 1 a 4. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **27. 9. 2026**). Komentár bol aktualizovaný na znenie účinné od 27. 9. 2026 (zmeny vykonané zákonom č. 310/2025 Z. z.); prepracované boli ustanovenia § 2, § 5, § 10, § 11, § 14, § 15, § 17, § 26 a § 43 a novo boli doplnené výklady k Čl. XIII a k prílohám č. 1 a 4. Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).
 
 ## Základné údaje
 

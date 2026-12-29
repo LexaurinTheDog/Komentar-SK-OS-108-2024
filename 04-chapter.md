@@ -332,6 +332,13 @@ Odsek 2 zavádza zvýšené sadzby (do 4 %, resp. 2 % obratu, v druhom prípade 
 
 Odseky 4 až 6 definujú kľúčové pojmy nevyhnutné pre výpočet obratovej pokuty — obrat (súčet tržieb, výnosov a príjmov z predaja bez nepriamych daní, zvýšený o verejnú finančnú pomoc premietajúcu sa do ceny produktu), pričom pri koordinovanom postupe a pri opakovanom porušení v rozšírenom rozsahu sa zohľadňuje obrat vo všetkých dotknutých členských štátoch, ak ho možno zistiť, nie iba na Slovensku — čo výrazne zvyšuje reálnu hrozbu sankcie pre nadnárodné podniky. Odseky 7 a 8 riešia praktický problém, keď obrat nemožno zistiť, je nulový alebo nižší ako dolná hranica sadzby (napr. u novozaloženej spoločnosti) — v takom prípade sa uplatní náhradný systém pevne stanovených rozpätí pokút, ktoré kopírujú štruktúru odsekov 1 až 3 (napr. 200 eur až 200 000 eur pri porušení povinnosti podľa odseku 1 písm. a), až 2 000 000 eur pri rozšírenom porušovaní), čím sa zabezpečuje, že sankcia zostáva citeľná aj bez použiteľného ekonomického základu. Odsek 9 napokon potvrdzuje, že pokuty plynú do štátneho rozpočtu, nie do osobitného fondu na odškodnenie spotrebiteľov — nároky poškodených spotrebiteľov na náhradu škody alebo vrátenie plnenia zostávajú vecou súkromnoprávnych nárokov mimo tohto verejnoprávneho sankčného mechanizmu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Stk/9/2025](https://obcan.justice.sk/content/public/item/3504d04d-2c4a-4934-b937-748226e3a5e6) — 23. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-9-2025.md)
+  > „Kasačný súd si je rovnako vedomý skutočnosti, že s účinnosťou od 1. júla 2024 došlo k ďalšej zmene právnej úpravy, ktorá mohla pre žalobcu, v porovnaní s právnou úpravou na jeho prípad aplikovanou, priniesť potenciálne nižšiu sankciu (§ 43 ods. 1 písm. a) zákona č. 108/2024 Z. z.). Keďže sú tu k dispozícii dve zmeny právnej úpravy v čase, ktorý uplynul medzi spáchaním správnych deliktov a vyhlásením rozsudku správneho súdu, bude úlohou žalovaného posúdiť, ktorá právna úprava ako celok je pre žalobcu najvýhodnejšia“
+  >
+  > „a túto na vec následne aplikovať.“
+
 ### § 44
 
 > Všeobecné zásady ukladania pokút
